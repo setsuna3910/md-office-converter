@@ -1,0 +1,11 @@
+/home/setsuna/md-office-converter/build-fixed/CMakeFiles/md-office-converter.dir
+/home/setsuna/md-office-converter/build-fixed/CMakeFiles/package.dir
+/home/setsuna/md-office-converter/build-fixed/CMakeFiles/package_source.dir
+/home/setsuna/md-office-converter/build-fixed/CMakeFiles/edit_cache.dir
+/home/setsuna/md-office-converter/build-fixed/CMakeFiles/rebuild_cache.dir
+/home/setsuna/md-office-converter/build-fixed/CMakeFiles/list_install_components.dir
+/home/setsuna/md-office-converter/build-fixed/CMakeFiles/install.dir
+/home/setsuna/md-office-converter/build-fixed/CMakeFiles/install/local.dir
+/home/setsuna/md-office-converter/build-fixed/CMakeFiles/install/strip.dir
+/home/setsuna/md-office-converter/build-fixed/CMakeFiles/md-office-converter_autogen_timestamp_deps.dir
+/home/setsuna/md-office-converter/build-fixed/CMakeFiles/md-office-converter_autogen.dir

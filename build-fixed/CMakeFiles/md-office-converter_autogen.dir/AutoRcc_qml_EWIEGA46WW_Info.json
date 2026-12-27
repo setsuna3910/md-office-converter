@@ -1,0 +1,22 @@
+{
+	"BUILD_DIR" : "/home/setsuna/md-office-converter/build-fixed/md-office-converter_autogen",
+	"CMAKE_BINARY_DIR" : "/home/setsuna/md-office-converter/build-fixed",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/setsuna/md-office-converter/build-fixed",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/setsuna/md-office-converter",
+	"CMAKE_SOURCE_DIR" : "/home/setsuna/md-office-converter",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/setsuna/md-office-converter/build-fixed/md-office-converter_autogen/include",
+	"INPUTS" : [ "/home/setsuna/md-office-converter/qml/Main.qml" ],
+	"LOCK_FILE" : "/home/setsuna/md-office-converter/build-fixed/CMakeFiles/md-office-converter_autogen.dir/AutoRcc_qml_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "qml" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_qml.cpp",
+	"RCC_EXECUTABLE" : "/home/setsuna/.nix-profile/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/setsuna/md-office-converter/build-fixed/CMakeFiles/md-office-converter_autogen.dir/AutoRcc_qml_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/home/setsuna/md-office-converter/qml.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

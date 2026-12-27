@@ -1,0 +1,2 @@
+/home/setsuna/md-office-converter/_CPack_Packages/Linux/ZIP/md-office-converter-0.1.0-Linux/md-office-converter
+/home/setsuna/md-office-converter/_CPack_Packages/Linux/ZIP/md-office-converter-0.1.0-Linux/tools/pdftotext

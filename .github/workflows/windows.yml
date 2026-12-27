@@ -1,0 +1,50 @@
+name: Windows Build
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build-windows:
+    runs-on: windows-2022
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Qt
+        uses: jurplel/install-qt-action@v4
+        with:
+          version: '6.8.3'
+          arch: win64_msvc2022_64
+          modules: qtquickcontrols2
+          cache: true
+
+      - name: Configure
+        shell: pwsh
+        run: cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        shell: pwsh
+        run: cmake --build build --config Release --parallel
+
+      - name: Prepare portable package
+        shell: pwsh
+        run: |
+          $package = "package"
+          New-Item -ItemType Directory -Force $package | Out-Null
+          Copy-Item "build/md-office-converter.exe" "$package/md-office-converter.exe"
+          windeployqt --release --qmldir qml --no-translations "$package/md-office-converter.exe"
+          if (Test-Path "tools/pdftotext.exe") {
+            New-Item -ItemType Directory -Force "$package/tools" | Out-Null
+            Copy-Item "tools/pdftotext.exe" "$package/tools/pdftotext.exe"
+          }
+          Compress-Archive -Path "$package/*" -DestinationPath "md-office-converter-windows.zip" -Force
+
+      - name: Upload Windows package
+        uses: actions/upload-artifact@v4
+        with:
+          name: md-office-converter-windows
+          path: md-office-converter-windows.zip

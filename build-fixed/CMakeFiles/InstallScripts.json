@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/setsuna/md-office-converter/build-fixed/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

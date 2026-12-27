@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=文档转换器
+Comment=PDF Markdown Word converter
+Exec=md-office-converter
+Icon=md-office-converter
+Terminal=false
+Categories=Office;Utility;
