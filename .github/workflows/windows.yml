@@ -17,10 +17,11 @@ jobs:
       - name: Install Qt
         uses: jurplel/install-qt-action@v4
         with:
-          version: '6.8.3'
+          version: '6.12.1'
           arch: win64_msvc2022_64
           modules: qtquickcontrols2
-          cache: true
+          aqtversion: '==3.2.1'
+          cache: false
 
       - name: Configure
         shell: pwsh
